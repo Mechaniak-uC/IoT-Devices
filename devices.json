@@ -2,7 +2,7 @@
   "devices": [
     {
       "id": "led-string",
-      "name": "LED String",
+      "name": "Lampki choinkowe",
       "description": "Łańcuch świetlny WS2812B na ESP32 sterowany z telefonu",
       "page": "https://mechaniak-uc.github.io/IoT-Devices/led-string/",
       "firmwareManifest": "https://mechaniak-uc.github.io/IoT-Devices/led-string/firmware/manifest.json",
