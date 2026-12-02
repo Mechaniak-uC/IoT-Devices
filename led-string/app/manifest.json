@@ -1,0 +1,12 @@
+{
+  "app": "pl.atnel.ledstring",
+  "versionCode": 43,
+  "versionName": "1.6.5",
+  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.6.5/LedString-1.6.5.apk",
+  "sha256": "d53450344fc2f6c7eeded18b0f0a2af9ffa99bcf1c00535c6b3f095fdc656c5f",
+  "size": 15019967,
+  "date": "2026-11-23",
+  "bundledFirmware": "1.2.4",
+  "minAndroid": 8,
+  "notes": "Po zmianie sieci aplikacja sama odnajduje sterownik pod nowym adresem. W środku firmware 1.2.4."
+}

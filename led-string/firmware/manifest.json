@@ -1,0 +1,9 @@
+{
+  "device": "led_string",
+  "version": "1.2.4",
+  "url": "https://mechaniak-uc.github.io/IoT-Devices/led-string/firmware/led_string-1.2.4.bin",
+  "sha256": "46857cfc9519c90eb5c1ebe709778e8740a59706ee05c591ad42379ae1e3f819",
+  "size": 1163664,
+  "date": "2026-11-18",
+  "notes": "Każdy sterownik ma własną sieć AP LED-String-XXXXXX. Strona sterownika: wyszukiwanie i zapis sieci WiFi, uproszczone mapowanie z filmu. Wyszukiwanie sieci nie rozłącza już telefonu."
+}

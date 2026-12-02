@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED String - łańcuch świetlny na ESP32</title>
+<meta name="description" content="LED String: łańcuch świetlny WS2812B na ESP32 sterowany z telefonu. Efekty, mapowanie diod, aplikacja Android i aktualizacje.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a href="../">IoT Devices</a>
+  <nav><a href="../">Wszystkie urządzenia</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>LED String</h1>
+    <p class="lead">Łańcuch świetlny z diodami WS2812B, sterowany przez ESP32. Obsługujesz go z aplikacji na Androida albo z przeglądarki w telefonie i komputerze, także na iPhonie.</p>
+    <a class="btn" href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.6.5/LedString-1.6.5.apk">Pobierz aplikację Android 1.6.5</a>
+    <a class="btn ghost" href="#instalacja">Jak zacząć</a>
+    <p class="small">Firmware sterownika: 1.2.4. Aplikacja wymaga Androida 8 lub nowszego.</p>
+  </div>
+  <div class="chain" aria-hidden="true">
+    <svg viewBox="0 0 400 170">
+      <path d="M10 70 C 100 10, 160 10, 200 80 S 320 160, 390 90" fill="none" stroke="#2c5a47" stroke-width="3"/>
+      <g>
+        <circle cx="30" cy="58" r="9" fill="#e8c77a"/><circle cx="70" cy="38" r="9" fill="#ff6b3d"/>
+        <circle cx="112" cy="30" r="9" fill="#7cc4ff"/><circle cx="152" cy="38" r="9" fill="#e8c77a"/>
+        <circle cx="185" cy="62" r="9" fill="#b3323c"/><circle cx="215" cy="98" r="9" fill="#2fb86a"/>
+        <circle cx="250" cy="126" r="9" fill="#e8c77a"/><circle cx="290" cy="138" r="9" fill="#ff6b3d"/>
+        <circle cx="330" cy="128" r="9" fill="#7cc4ff"/><circle cx="368" cy="104" r="9" fill="#b3323c"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<h2>Co potrafi</h2>
+<div class="grid">
+  <div class="card">
+    <h3>19 efektów</h3>
+    <p class="small">Stały kolor, Migotanie świąteczne, Fala po przewodzie, Tęcza, Oddech, Komety, Iskierki, Teatralne światełka, Płomień i inne. Każdy efekt ma własne kolory, szybkość, intensywność i szerokość.</p>
+  </div>
+  <div class="card">
+    <h3>Mapowanie diod</h3>
+    <p class="small">Telefon nagrywa film, na którym zapalają się kolejne diody. Sterownik zapamiętuje ich położenie, więc Fajerwerki, Zorza polarna czy Deszcz meteorów biegną po prawdziwym kształcie łańcucha.</p>
+  </div>
+  <div class="card">
+    <h3>Automatyczna zmiana efektów</h3>
+    <p class="small">Sterownik sam przełącza wybrane efekty co ustawiony czas, z płynnym przejściem.</p>
+  </div>
+  <div class="card">
+    <h3>Praca z siecią domową lub bez niej</h3>
+    <p class="small">Bez zapisanej sieci sterownik tworzy własną sieć <code>LED-String-XXXXXX</code>. Po podaniu sieci domowej pracuje w niej, a własną sieć wyłącza.</p>
+  </div>
+  <div class="card">
+    <h3>Aktualizacje przez internet</h3>
+    <p class="small">Sterownik w sieci domowej sam sprawdza, czy jest nowsza wersja. Przed instalacją porównuje sumę kontrolną, a gdy nowa wersja nie wystartuje, wraca do poprzedniej.</p>
+  </div>
+  <div class="card">
+    <h3>Widżety i motywy</h3>
+    <p class="small">Widżety na ekran główny Androida do szybkiego włączania. Cztery motywy kolorystyczne, te same w aplikacji i na stronie sterownika.</p>
+  </div>
+</div>
+
+<h2 id="instalacja">Jak zacząć</h2>
+<div class="card">
+  <ol class="steps">
+    <li>Podłącz łańcuch do zasilania. Sterownik uruchomi własną sieć WiFi <code>LED-String-XXXXXX</code>, gdzie XXXXXX to końcówka numeru sterownika, inna dla każdej sztuki.</li>
+    <li>Zainstaluj aplikację z przycisku powyżej. Telefon zapyta o zgodę na instalację spoza Sklepu Play.</li>
+    <li>Połącz telefon z siecią sterownika, hasło: <code>ledstring123</code>.</li>
+    <li>W aplikacji, w zakładce <b>WiFi</b>, wyszukaj swoją sieć domową i podaj hasło. Możesz to też zrobić w przeglądarce pod adresem <code>http://192.168.4.1</code>.</li>
+    <li>Wróć telefonem do sieci domowej. Aplikacja sama odnajdzie sterownik pod nowym adresem.</li>
+  </ol>
+  <p class="small">Ustawienia fabryczne: naciśnij przycisk RST na sterowniku dwa razy, drugi raz w ciągu 3 sekund od pierwszego. Łańcuch mrugnie trzy razy na czerwono.</p>
+</div>
+
+<h2>Dane techniczne</h2>
+<div class="card">
+  <table>
+    <tr><th>Układ</th><td>ESP32 (dwa rdzenie 240 MHz), 4 MB pamięci flash</td></tr>
+    <tr><th>Diody</th><td>WS2812B, od 1 do 600 sztuk, domyślnie 50</td></tr>
+    <tr><th>Łączność</th><td>WiFi 2,4 GHz, tryb własnej sieci (AP) i sieci domowej (STA)</td></tr>
+    <tr><th>Sterowanie</th><td>aplikacja Android, strona WWW w sterowniku, interfejs HTTP z danymi JSON</td></tr>
+    <tr><th>Pobór prądu</th><td>kolor biały, jasność 100%: ok. 1,2 A przy 25 diodach i ok. 2 A przy 50 diodach</td></tr>
+  </table>
+</div>
+
+<h2>Wersje</h2>
+<div class="card">
+  <table>
+    <tr><th>Składnik</th><th>Wersja</th><th>Pobierz</th></tr>
+    <tr><td>Aplikacja Android</td><td>1.6.5</td><td><a href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.6.5/LedString-1.6.5.apk">LedString-1.6.5.apk</a></td></tr>
+    <tr><td>Firmware sterownika</td><td>1.2.4</td><td><a href="firmware/led_string-1.2.4.bin">led_string-1.2.4.bin</a></td></tr>
+  </table>
+  <p class="small">Pliki dla urządzeń: <a href="firmware/manifest.json">firmware/manifest.json</a> i <a href="app/manifest.json">app/manifest.json</a>. Starsze wersje są w <a href="https://github.com/Mechaniak-uC/IoT-Devices/releases">wydaniach na GitHubie</a>.</p>
+</div>
+
+<footer>
+  <a href="../">Wszystkie urządzenia</a>
+</footer>
+
+</div>
+</body>
+</html>
