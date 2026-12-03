@@ -1,12 +1,12 @@
 {
   "app": "pl.atnel.ledstring",
-  "versionCode": 43,
-  "versionName": "1.6.5",
-  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.6.5/LedString-1.6.5.apk",
-  "sha256": "d53450344fc2f6c7eeded18b0f0a2af9ffa99bcf1c00535c6b3f095fdc656c5f",
-  "size": 15019967,
-  "date": "2026-11-23",
-  "bundledFirmware": "1.2.4",
+  "versionCode": 44,
+  "versionName": "1.7.0",
+  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.7.0/LedString-1.7.0.apk",
+  "sha256": "47f57482922542972d221a5d2205b61965946569daec7cd16cf676df752aa5d2",
+  "size": 11073868,
+  "date": "2026-12-03",
+  "bundledFirmware": "1.3.0",
   "minAndroid": 8,
-  "notes": "Po zmianie sieci aplikacja sama odnajduje sterownik pod nowym adresem. W środku firmware 1.2.4."
+  "notes": "Karta „Czas świecenia”: harmonogram i wyłącznik czasowy. Informacja o nowej wersji aplikacji i sterownika. Przekazywanie godziny sterownikowi. W środku firmware 1.3.0. Wersja podpisana stałym kluczem: przy przejściu z 1.6.x trzeba raz odinstalować starą aplikację."
 }
