@@ -1,12 +1,12 @@
 {
   "app": "pl.atnel.ledstring",
-  "versionCode": 44,
-  "versionName": "1.7.0",
-  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.7.0/LedString-1.7.0.apk",
-  "sha256": "47f57482922542972d221a5d2205b61965946569daec7cd16cf676df752aa5d2",
-  "size": 11073868,
+  "versionCode": 50,
+  "versionName": "1.8.2",
+  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.8.2/LedString-1.8.2.apk",
+  "sha256": "e3510fc72ebf52d21933c3e2fc0c5f6ea4502e6c94d16cc3ac572e51c188ff12",
+  "size": 11148424,
   "date": "2026-12-03",
-  "bundledFirmware": "1.3.0",
+  "bundledFirmware": "1.4.1",
   "minAndroid": 8,
-  "notes": "Karta „Czas świecenia”: harmonogram i wyłącznik czasowy. Informacja o nowej wersji aplikacji i sterownika. Przekazywanie godziny sterownikowi. W środku firmware 1.3.0. Wersja podpisana stałym kluczem: przy przejściu z 1.6.x trzeba raz odinstalować starą aplikację."
+  "notes": "Karta „Home Assistant” w Ustawieniach. Przycisk „Połącz ze sterownikiem” i samodzielne przełączanie telefonu do sieci domowej po konfiguracji sterownika. „Zapomnij sieć domową”. Przycisk „Zmień” i kolorowe opisy w karcie „Czas świecenia”. W środku firmware 1.4.1."
 }

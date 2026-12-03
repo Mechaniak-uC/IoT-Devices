@@ -1,9 +1,9 @@
 {
   "device": "led_string",
-  "version": "1.3.0",
-  "url": "https://mechaniak-uc.github.io/IoT-Devices/led-string/firmware/led_string-1.3.0.bin",
-  "sha256": "62a28ca965760d993a6ad97ef1d0e7c68b215d7590535cd7992e118b5ea73355",
-  "size": 1179728,
+  "version": "1.4.1",
+  "url": "https://mechaniak-uc.github.io/IoT-Devices/led-string/firmware/led_string-1.4.1.bin",
+  "sha256": "d38615fff04839e17b00a9aeb821e424c8571a2714de93ea0e47102e73b4d872",
+  "size": 1221408,
   "date": "2026-12-03",
-  "notes": "Harmonogram świecenia (do 4 przedziałów z dniami tygodnia) i wyłącznik czasowy. Czas z internetu, a w trybie AP z telefonu. Codzienne sprawdzanie aktualizacji o 3:00 z informacją o nowej wersji."
+  "notes": "Integracja z Home Assistant przez MQTT: światło z jasnością, efektami i kolorem, lista efektów, suwaki parametrów, kolor dodatkowy, automatyczna zmiana efektów i wyłącznik czasowy. Polecenie „Zapomnij sieć domową” w aplikacji i na stronie sterownika."
 }

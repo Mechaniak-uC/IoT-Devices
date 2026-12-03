@@ -19,9 +19,9 @@
   <div>
     <h1>Lampki choinkowe</h1>
     <p class="lead">Łańcuch świetlny z diodami WS2812B, sterowany przez ESP32. Obsługujesz go z aplikacji na Androida albo z przeglądarki w telefonie i komputerze, także na iPhonie.</p>
-    <a class="btn" href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.7.0/LedString-1.7.0.apk">Pobierz aplikację Android 1.7.0</a>
+    <a class="btn" href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.8.2/LedString-1.8.2.apk">Pobierz aplikację Android 1.8.2</a>
     <a class="btn ghost" href="#instalacja">Jak zacząć</a>
-    <p class="small">Firmware sterownika: 1.3.0. Aplikacja wymaga Androida 8 lub nowszego. Masz wersję 1.6.x? Odinstaluj ją raz przed instalacją 1.7.0, bo nowa wersja ma inny podpis.</p>
+    <p class="small">Firmware sterownika: 1.4.1. Aplikacja wymaga Androida 8 lub nowszego. Masz wersję 1.6.x? Odinstaluj ją raz przed instalacją, bo od wersji 1.7.0 aplikacja ma inny podpis.</p>
   </div>
   <div class="chain" aria-hidden="true">
     <svg viewBox="0 0 400 170">
@@ -53,7 +53,11 @@
   </div>
   <div class="card">
     <h3>Praca z siecią domową lub bez niej</h3>
-    <p class="small">Bez zapisanej sieci sterownik tworzy własną sieć <code>LED-String-XXXXXX</code>. Po podaniu sieci domowej pracuje w niej, a własną sieć wyłącza.</p>
+    <p class="small">Bez zapisanej sieci sterownik tworzy własną sieć <code>LED-String-XXXXXX</code>. Po podaniu sieci domowej pracuje w niej, a własną sieć wyłącza. Aplikacja sama łączy telefon z siecią sterownika i po konfiguracji przełącza go do sieci domowej. Przycisk „Zapomnij sieć domową” przywraca własną sieć bez kasowania innych ustawień.</p>
+  </div>
+  <div class="card">
+    <h3>Home Assistant</h3>
+    <p class="small">Przez MQTT (np. dodatek Mosquitto) lampki pojawiają się w Home Assistant same: światło z jasnością i kolorem, lista efektów, suwaki szybkości, intensywności, szerokości i nasycenia, kolor dodatkowy, automatyczna zmiana efektów i wyłącznik czasowy. Ustawienia brokera są w aplikacji i na stronie sterownika.</p>
   </div>
   <div class="card">
     <h3>Aktualizacje przez internet</h3>
@@ -74,9 +78,9 @@
   <ol class="steps">
     <li>Podłącz łańcuch do zasilania. Sterownik uruchomi własną sieć WiFi <code>LED-String-XXXXXX</code>, gdzie XXXXXX to końcówka numeru sterownika, inna dla każdej sztuki.</li>
     <li>Zainstaluj aplikację z przycisku powyżej. Telefon zapyta o zgodę na instalację spoza Sklepu Play.</li>
-    <li>Połącz telefon z siecią sterownika, hasło: <code>ledstring123</code>.</li>
-    <li>W aplikacji, w zakładce <b>WiFi</b>, wyszukaj swoją sieć domową i podaj hasło. Możesz to też zrobić w przeglądarce pod adresem <code>http://192.168.4.1</code>.</li>
-    <li>Wróć telefonem do sieci domowej. Aplikacja sama odnajdzie sterownik pod nowym adresem.</li>
+    <li>W aplikacji, w zakładce <b>WiFi</b>, stuknij <b>Połącz ze sterownikiem</b> i wybierz sieć <code>LED-String-XXXXXX</code>. Możesz też połączyć się z nią ręcznie, hasło: <code>ledstring123</code>.</li>
+    <li>Wyszukaj swoją sieć domową i podaj hasło. Możesz to też zrobić w przeglądarce pod adresem <code>http://192.168.4.1</code>.</li>
+    <li>Gdy telefon zapyta, zapisz sieć domową. Telefon wróci do niej sam, a aplikacja odnajdzie sterownik pod nowym adresem.</li>
   </ol>
   <p class="small">Ustawienia fabryczne: naciśnij przycisk RST na sterowniku dwa razy, drugi raz w ciągu 3 sekund od pierwszego. Łańcuch mrugnie trzy razy na czerwono.</p>
 </div>
@@ -96,8 +100,8 @@
 <div class="card">
   <table>
     <tr><th>Składnik</th><th>Wersja</th><th>Pobierz</th></tr>
-    <tr><td>Aplikacja Android</td><td>1.7.0</td><td><a href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.7.0/LedString-1.7.0.apk">LedString-1.7.0.apk</a></td></tr>
-    <tr><td>Firmware sterownika</td><td>1.3.0</td><td><a href="firmware/led_string-1.3.0.bin">led_string-1.3.0.bin</a></td></tr>
+    <tr><td>Aplikacja Android</td><td>1.8.2</td><td><a href="https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.8.2/LedString-1.8.2.apk">LedString-1.8.2.apk</a></td></tr>
+    <tr><td>Firmware sterownika</td><td>1.4.1</td><td><a href="firmware/led_string-1.4.1.bin">led_string-1.4.1.bin</a></td></tr>
   </table>
   <p class="small">Pliki dla urządzeń: <a href="firmware/manifest.json">firmware/manifest.json</a> i <a href="app/manifest.json">app/manifest.json</a>. Starsze wersje są w <a href="https://github.com/Mechaniak-uC/IoT-Devices/releases">wydaniach na GitHubie</a>.</p>
 </div>
