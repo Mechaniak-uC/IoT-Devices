@@ -1,12 +1,12 @@
 {
   "app": "pl.atnel.ledstring",
-  "versionCode": 50,
-  "versionName": "1.8.2",
-  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.8.2/LedString-1.8.2.apk",
-  "sha256": "e3510fc72ebf52d21933c3e2fc0c5f6ea4502e6c94d16cc3ac572e51c188ff12",
-  "size": 11148424,
-  "date": "2026-12-03",
+  "versionCode": 51,
+  "versionName": "1.8.3",
+  "url": "https://github.com/Mechaniak-uC/IoT-Devices/releases/download/led-string-app-1.8.3/LedString-1.8.3.apk",
+  "sha256": "901b63b401207265e9201be92d1f955c4c78c699511ebee3c77097f813b68409",
+  "size": 11149128,
+  "date": "2026-12-12",
   "bundledFirmware": "1.4.1",
   "minAndroid": 8,
-  "notes": "Karta „Home Assistant” w Ustawieniach. Przycisk „Połącz ze sterownikiem” i samodzielne przełączanie telefonu do sieci domowej po konfiguracji sterownika. „Zapomnij sieć domową”. Przycisk „Zmień” i kolorowe opisy w karcie „Czas świecenia”. W środku firmware 1.4.1."
+  "notes": "Edycja koloru: pola HEX i RGB schowane pod przyciskiem „Więcej”, większe odstępy między etykietami a suwakami. Edycja efektu: bez zbędnego komunikatu, stonowany przycisk „Anuluj”. Wartości przy suwakach w pigułce z ikoną ołówka zamiast podkreślenia. W środku firmware 1.4.1."
 }
